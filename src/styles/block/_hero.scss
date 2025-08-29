@@ -1,0 +1,72 @@
+.hero {
+  min-height: 937px;
+  background: url('/public/images/hero.webp') no-repeat center bottom;
+  padding-top: 96px;
+
+  &__top {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 48px;
+    text-align: center;
+  }
+
+  &__title {
+    font-weight: 600;
+    font-size: 96px;
+    line-height: 24px;
+  }
+
+  &__text {
+    font-size: 20px;
+    line-height: 30px;
+    color: #E1E1E1;
+    max-width: 517px;
+  }
+
+  &__link {
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 36px;
+    display: inline-flex;
+    gap: 16px;
+    transition: .2s;
+    position: relative;
+    overflow: hidden;
+
+
+  }
+
+  @include dekstop-min() {
+    &__title {
+      font-size: 80px;
+    }
+  }
+
+  @include tablet() {
+    & {
+      padding-top: 30px;
+      min-height: 500px;
+      background-size: contain;
+    }
+
+    &__top {
+      gap: 24px;
+    }
+
+    &__title {
+      font-size: 52px;
+      line-height: 52px;
+    }
+
+    &__text {
+      font-size: 15px;
+      line-height: 22px;
+    }
+
+    &__link {
+      font-size: 14px;
+    }
+  }
+
+}

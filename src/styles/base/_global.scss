@@ -1,0 +1,22 @@
+body {
+  font-family: $font-ClashDisplay;
+  font-weight: 400;
+  color: $color-white;
+  background: $color-black;
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+}
+
+*::selection {
+  background: $color-white;
+  color: $color-black;
+}
+
+ul {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}

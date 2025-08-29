@@ -1,0 +1,132 @@
+.header {
+  padding-block: 24px;
+  transition: 1s;
+  background: $color-black;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+
+  
+
+  &__inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  &__menu-list {
+    display: flex;
+    gap: 32px;
+    align-items: center;
+  }
+
+  &__menu-link {
+    position: relative;
+
+    &::after {
+      content: '';
+      position: absolute;
+      width: 0%;
+      height: 2px;
+      left: 50%;
+      bottom: 0;
+      transform: translateX(-50%);
+      background: $color-white;
+      transition: .2s;
+    }
+
+    &:hover::after {
+      width: 100%;
+    }
+
+  }
+
+  &__menu-button {
+    display: none;
+  }
+
+  &__button {
+    padding: 18.5px 26px;
+    background: transparent;
+    border: $border-color-white;
+    color: $color-white;
+    border-radius: $border-radius;
+    font-weight: 500;
+    transition: .2s;
+
+    &:hover {
+      background: white;
+      color: $color-black;
+    }
+  }
+
+  &__open-close-btn {
+    width: 40px;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: transparent;
+    border: $border-color-white;
+    border-radius: $border-radius;
+    display: none;
+    color: $color-white;
+    transition: .1s;
+    position: relative;
+
+    &::after {
+      content: '';
+      position: absolute;
+      background: red;
+      inset: -10px;
+      background: transparent;
+    }
+  }
+
+  @include dekstop() {
+    &__button {
+      padding: 18.5px 26px;
+      padding: 12px 18px;
+
+    }
+  }
+
+  @include tablet() {
+    & {
+      padding-block: 32px;
+    }
+
+    &__menu {
+      position: fixed;
+      inset: 0;
+      background: black;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      top: 96px;
+      transform: translateY(-200%);
+      transition: .4s;
+      z-index: 1000;
+
+      &-list {
+        flex-direction: column;
+        gap: 30px;
+      }
+
+      &-link {
+        font-size: 22px;
+
+        &::after {
+          content: '';
+          display: none;
+        }
+      }
+    }
+
+    &__menu.active {
+      transform: translateY(0%);
+    }
+
+  }
+}

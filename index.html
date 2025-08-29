@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="src/styles/main.scss">
+  <title>LuxureDetails</title>
+</head>
+
+<body>
+
+  <header class="header">
+    <div class="container">
+      <div class="header__inner">
+        <a href="/" class="header__logo logo">
+          <img src="public/icons/logo.svg" alt="" width="136" height="13">
+        </a>
+        <nav class="header__menu" data-menu>
+          <ul class="header__menu-list">
+            <li class="header__menu-item"><a href="#" class="header__menu-link">Services</a></li>
+            <li class="header__menu-item"><a href="#" class="header__menu-link">Pricing</a></li>
+            <li class="header__menu-item"><a href="#" class="header__menu-link">About</a></li>
+            <li class="header__menu-item"><a href="#" class="header__menu-link">Contact</a></li>
+            <li class="header__menu-item header__menu-button visible-visible">
+              <button class="header__button ">
+                Get a quote
+              </button>
+            </li>
+          </ul>
+        </nav>
+        <button class="header__open-close-btn visible-visible" data-menu-btn>
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+            <g fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.4">
+              <path d="M5 5L19 19M5 19L19 5">
+                <animate fill="freeze" attributeName="d" dur="0.2s"
+                  values="M5 5L19 19M5 19L19 5;M5 5L19 5M5 19L19 19" />
+              </path>
+              <path d="M12 12H12" opacity="0">
+                <animate fill="freeze" attributeName="d" begin="0.1s" dur="0.2s" values="M12 12H12;M5 12H19" />
+                <set fill="freeze" attributeName="opacity" begin="0.1s" to="1" />
+              </path>
+            </g>
+          </svg>
+        </button>
+        <button class="header__button visible-hidden">
+          Get a quote
+        </button>
+      </div>
+    </div>
+  </header>
+  <main class="main">
+    <section class="hero">
+      <div class="container">
+        <div class="hero__top">
+          <h1 class="hero__title">Luxury car detailing</h1>
+          <p class="hero__text">Experience the prestige of a professionally detailed car,
+            radiating elegance and refinement at every turn.
+          </p>
+          <a href="#" class="hero__link">
+            Let’s connect <img src="public/icons/topline.svg" alt="">
+          </a>
+        </div>
+      </div>
+    </section>
+    <section class="detail">
+
+      <div class="container">
+        <div class="detail__top" data-aos="fade-down">
+          <p class="detail__top-text text">Luxury car detailing</p>
+        </div>
+        <div class="detail__inner">
+          <div class="detail__inner-top">
+            <h2 class="detail__inner-title subtitle">
+              Love in Every Detail
+            </h2>
+            <p class="detail__inner-text text">
+              Immerse yourself in luxury with our bespoke detailing packages tailored to your car's unique needs.
+            </p>
+          </div>
+
+          <ul class="detail__list">
+            <li class="detail__item" data-aos="fade-up">
+              <div class="detail__item-img">
+                <img src="public/images/col1.jpg" alt="" width="352" height="352">
+              </div>
+              <div class="detail__item-content">
+                <h4 class="detail__item-title">Entry level detail</h4>
+                <p class="detail__item-text">Treat your luxury car to a thorough hand wash and wax application.</p>
+              </div>
+              <a href="#" class="detail__item-link">Learn more <img src="public/icons/leftline.svg" alt=""></a>
+            </li>
+            <li class="detail__item" data-aos="fade-up">
+              <div class="detail__item-img">
+                <img src="public/images/col2.jpg" alt="" width="352" height="352">
+              </div>
+              <div class="detail__item-content">
+                <h4 class="detail__item-title">Maintenance detail</h4>
+                <p class="detail__item-text">Ensure your car's longevity with a periodic exterior protection treatment.
+                </p>
+              </div>
+              <a href="#" class="detail__item-link">Learn more <img src="public/icons/leftline.svg" alt=""></a>
+            </li>
+            <li class="detail__item" data-aos="fade-up">
+              <div class="detail__item-img">
+                <img src="public/images/col3.jpg" alt="" width="352" height="352">
+              </div>
+              <div class="detail__item-content">
+                <h4 class="detail__item-title">Full detail</h4>
+                <p class="detail__item-text">Pamper your vehicle with a complete treatment, leaving no detail
+                  overlooked.</p>
+              </div>
+              <a href="#" class="detail__item-link">Learn more <img src="public/icons/leftline.svg" alt=""></a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+    <section class="video" data-aos="zoom-in">
+      <div class="container">
+        <div class="video__content">
+          <video class="video-src" src="public/images/181536-866999858_small.mp4" muted></video>
+          <button class="video__button">
+            <picture>
+              <source srcset="/public/icons/play.svg" media=(max-width:480px) width="21" height="21">
+              <img src="/public/icons/play.svg" alt="" width="43" height="48">
+            </picture>
+            <span>Play showreel</span>
+          </button>
+        </div>
+      </div>
+    </section>
+    <section class="car">
+      <div class="container">
+        <div class="car__inner">
+          <div class="car__one" data-aos="fade-right">
+            <h2 class="car__one-title subtitle">
+              We will take good
+              care of your car
+            </h2>
+            <img src="public/images/mercedes.jpg" alt="" width="448" height="341">
+          </div>
+          <div class="car__two" data-aos="fade-left">
+            <ul class="car__list">
+              <li class="car__item" data-aos="fade-left" data-aos-delay="100">
+                <div class="car__item-top">
+                  <img src="public/icons/scoup.svg" alt="" width="24" height="24">
+                  <h4 class="car__item-title">
+                    Precise work
+                  </h4>
+                </div>
+                <div class="cat__item-center">
+                  We uphold the highest standards of professionalism when servicing your vehicles.
+                </div>
+              </li>
+              <li class="car__item" data-aos="fade-left" data-aos-delay="200">
+                <div class="car__item-top">
+                  <img src="public/icons/diamond.svg" alt="" width="24" height="24">
+                  <h4 class="car__item-title">
+                    Premium Products and Services
+                  </h4>
+                </div>
+                <div class="cat__item-center">
+                  Ensure your car's longevity with a periodic exterior protection treatment. </div>
+              </li>
+
+              <li class="car__item" data-aos="fade-left" data-aos-delay="300">
+                <div class="car__item-top">
+                  <img src="public/icons/shit.svg" alt="" width="24" height="24">
+                  <h4 class="car__item-title">
+                    High-Level Security and Privacy
+                  </h4>
+                </div>
+                <div class="cat__item-center">
+                  We understand the importance of privacy and security for their our clientele.
+              </li>
+            </ul>
+            <a href="#" class="car__two-link">
+              Get a quote now <img src="public/icons/topline.svg" alt="">
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="banner">
+      <div class="container">
+        <div class="banner__inner">
+          <div class="banner__content" data-aos="fade-right">
+            <h2 class="banner__title subtitle">
+              Book your luxury
+              car detailing today
+            </h2>
+            <p class="banner__text">
+              Click the link bellow. Fill out the details and we’ll get back to you in less than 24 hours.
+            </p>
+            <a href="#" class="banner__link">
+              Get a quote now <img src="public/icons/topline.svg" alt="">
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__inner" data-aos="fade-left">
+
+        <div class="footer__one">
+          <a href="/" class="footer__logo logo">
+            <img src="public/icons/logo.svg" alt="" width="136" height="13">
+          </a>
+          <p class="footer__text">
+            Experience the prestige of a professionally detailed car, radiating elegance and refinement at every turn.
+          </p>
+        </div>
+
+        <div class="footer__two">
+          <ul class="footer__list">
+            <li class="footer__item title">Website</li>
+            <li class="footer__item"><a href="#" class="footer__link">Services</a></li>
+            <li class="footer__item"><a href="#" class="footer__link">Pricing</a></li>
+            <li class="footer__item"><a href="#" class="footer__link">About</a></li>
+          </ul>
+          <ul class="footer__list">
+            <li class="footer__item title">Contact</li>
+            <li class="footer__item"><a href="#" class="footer__link">Get a quote</a></li>
+            <li class="footer__item"><a href="#" class="footer__link">Contact form</a></li>
+            <li class="footer__item"><a href="#" class="footer__link">Email us</a></li>
+          </ul>
+          <ul class="footer__list">
+            <li class="footer__item title">Social Media</li>
+            <li class="footer__item"><a href="#" class="footer__link">Facebook</a></li>
+            <li class="footer__item"><a href="#" class="footer__link">Instagram</a></li>
+            <li class="footer__item"><a href="#" class="footer__link">Twitter</a></li>
+            <li class="footer__item"><a href="#" class="footer__link">Youtube</a></li>
+          </ul>
+        </div>
+
+      </div>
+      <div class="footer__bottom" data-aos="fade-right">
+        <p class="footer__copy">LuxureDetails © 2024</p>
+        <ul class="footer__setting-list">
+          <li class="footer__setting-item"><a href="#" class="footer__setting-link">Cookie policy</a></li>
+          <li class="footer__setting-item"><a href="#" class="footer__setting-link">Terms of service </a></li>
+          <li class="footer__setting-item"><a href="#" class="footer__setting-link">Privacy policy</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+</body>
+<script type="module" src="/src/js/main.js"></script>
+
+</html>

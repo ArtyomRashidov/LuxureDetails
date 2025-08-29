@@ -1,0 +1,42 @@
+.video {
+  padding-block: 121px 200px;
+
+  &__content {
+    width: 100%;
+    position: relative;
+    overflow: hidden;
+  }
+
+  &__button {
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    align-items: center;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    cursor: pointer;
+    background: transparent;
+    border: none;
+    color: $color-white;
+    transition: .3s;
+    opacity: 1;
+  }
+
+  &__button.active {
+    opacity: 0;
+  }
+
+
+  @include tablet() {
+    & {
+      padding-block: 20px 60px;
+    }
+
+    &__button {
+      gap: 10px;
+      font-size: 13px;
+    }
+  }
+}
